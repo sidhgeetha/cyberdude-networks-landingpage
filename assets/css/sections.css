@@ -1,0 +1,350 @@
+/* =========================================
+   SECTIONS (Hero, Cards, Content)
+   ========================================= */
+
+/* --- Hero Section --- */
+.hero-section-rows {
+  width: 100%;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+   margin-top: 5rem;
+  
+  
+}
+
+.hero-section-rows .hero-section-title {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+
+  align-items: center;
+  z-index: 1;
+}
+
+.hero-section-title .title2 {
+  display: block;
+  margin-top: .2rem;
+  font-size: 3rem;
+  color: hsl(22, 89%, 56%);
+}
+
+.hero-section-title .title-one {
+  font-size: 4rem;
+  font-weight: bold;
+  color: hsl(0, 0%, 100%);
+}
+
+/* --- Course Cards --- */
+.hero-section-rows .course-layout-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  justify-content: center;
+  gap: 2rem;
+  z-index: 1;
+  margin-left: 52px;
+  margin-right: 52px;
+  margin-top: 4rem;
+}
+
+
+
+.course-layout-container .course-card{
+   display: flex; 
+  flex-direction: column; 
+  gap: 1rem;
+  transition: transform 0.3s ease;
+  padding: 1rem;
+  border-radius: 12px;
+  height: 100%; 
+  text-align: left;
+  background-color: hsl(189, 57%, 61%);
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  border-radius: 12px;
+}
+
+
+
+.card-details{
+  flex: 1; 
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap:.2rem;
+}
+ .view-course{
+  font-size: 10px;
+  font-weight: bolder;
+  padding:10px;
+  text-align: left;
+  margin:0;
+}
+
+
+
+
+
+
+.card-details h3 {
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+/* --- Testimonials --- */
+.testimonial-container {
+  padding: 2rem 2rem;
+}
+
+.testimonial-container .testimonial-title {
+  margin: 4rem;
+  text-align: center;
+}
+
+.testimonial-title h2 {
+  font-size: 3.5rem;
+  font-weight: bold;
+  color: hsl(0, 0%, 100%);
+}
+
+.testimonial-container .feedback-card-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  justify-content: center;
+  gap: 2rem;
+  z-index: 1;
+  margin-bottom: 4rem;
+  margin-top: 2rem;
+}
+
+.feedback-card-container .feedback-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  transition: transform 0.3s ease;
+  padding: 1rem;
+  border-radius: 12px;
+  background-color: hsl(200, 18%, 24%);
+}
+
+.feedback-card-container .feedback-card h3 {
+  display: block;
+  margin-top: 0.5rem;
+  text-align: right;
+  font-size: 1rem;
+  font-weight: lighter;
+  color: hsl(22, 100%, 68%);
+}
+
+/* --- Subscribe CTA --- */
+.subscribe {
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  
+  background-color: hsl(189, 57%, 61%);
+  color: hsl(0, 0%, 100%);
+}
+
+.even-columns {
+  display: grid;
+  gap: 1rem;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 0 2rem 4rem;
+  margin: 0;
+}
+
+.even-columns p {
+  font-size: 2.5rem;
+  color: var(--clr-accent-600);
+}
+
+.button-subscribe {
+  font-size: 1rem;
+  font-weight: bold;
+  padding: 1rem;
+}
+
+/* --- FAQ Section --- */
+.faq-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 2rem 2rem;
+  background-color: hsl(260, 6%, 10%);
+  color: hsl(0, 0%, 100%);
+}
+
+.faq-container .faq-title {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  transition: transform 0.3s ease;
+  padding: 1rem;
+}
+
+.faq-container .faq-title h2 {
+  font-size: 3rem;
+  text-align: left;
+  margin-top: 32px;
+  font-weight: bolder;
+}
+
+.faq-container .faq-title p {
+  margin-bottom: 24px;
+}
+
+.faq-container .faq-content {
+  display: grid;
+  /* Defaults to block or defined via media queries */
+  justify-content: center;
+  gap: 2rem;
+  z-index: 1;
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.faq-content .faq-card {
+  height: 100%;
+  width: 100%;
+  padding: 24px;
+  color: hsl(189, 93%, 94%);
+  border-radius: 8px;
+  background-color: hsl(200, 18%, 24%);
+}
+
+.faq-content .faq-card p.question {
+  font-weight: bold;
+  color: hsl(189, 93%, 94%);
+  font-size: 1.6rem;
+}
+
+.faq-container .faq-title a.btn {
+  text-decoration: none;
+  background-color: hsl(22, 89%, 56%);
+  color: white;
+  width: 8rem;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 1.125em 1.5em -1em hsl(12, 88%, 40%);
+}
+
+
+
+
+/* responsiveness*/
+
+/* Tablet (Min-width: 50em) */
+@media (min-width: 50em) {
+  .even-columns {
+    grid-auto-flow: column;
+    grid-auto-columns: 3fr 1fr;
+  }
+}
+
+/* Desktop (Max-width: 80em /1280px) */
+@media (max-width: 80em) {
+  .hero-section-rows .course-layout-container,
+  .testimonial-container .feedback-card-container,
+  .faq-container .faq-content {
+    grid-template-columns: repeat(3, 1fr);
+    margin-left: 32px;
+    margin-right: 32px;
+    gap: 1.5rem;
+  }
+
+  .subscribe .even-columns {
+    padding: 2rem 32px;
+  }
+}
+
+/*  Tablet  900px) */
+@media (max-width: 56.25em) {
+  .hero-section-rows .course-layout-container,
+  .testimonial-container .feedback-card-container,
+  .faq-container .faq-content {
+    grid-template-columns: repeat(2, 1fr);
+    margin-left: 24px;
+    margin-right: 24px;
+    gap: 1.25rem;
+  }
+
+  .subscribe .even-columns {
+    padding: 2rem 24px;
+  }
+}
+
+/* Mobile  800px) */
+@media (max-width: 50em) {
+  /* Hero */
+  .hero-section-title .title-one {
+    font-size: 32px;
+    text-align: center;
+  }
+  .hero-section-title .title2 {
+  
+    font-size: 1.5rem;
+  }
+
+  /* 1 column for all grids */
+  .hero-section-rows .course-layout-container,
+  .testimonial-container .feedback-card-container,
+  .faq-container .faq-content {
+    grid-template-columns: 1fr;
+    margin-left: 1rem;
+    margin-right: 1rem;
+    gap: 1rem;
+  }
+
+  /* course-card */
+ 
+  
+  .course-card .card-details {
+    padding: 0;
+    margin-bottom: 0;
+    display: block;
+  }
+  .course-layout-container .card-details a,
+  .course-layout-container .card-details p,
+  .feedback-card-container .feedback-card p {
+    display: inline-block;
+    margin-top: 0.5rem;
+  }
+
+ 
+
+  /* FAQ  */
+  .faq-container .faq-title {
+    padding: 1rem 1rem 0.5rem 1rem;
+  }
+  .faq-container .faq-title p {
+    margin-bottom: 1rem;
+  }
+
+  /* subscribe section */
+  .subscribe .even-columns {
+    padding: 1.5rem 1rem;
+   
+  }
+  .subscribe .even-columns p {
+    font-size: 2rem;
+    text-align: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+  }
+  .subscribe .even-columns button {
+    width: 50%;
+  }
+}
